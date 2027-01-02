@@ -11,9 +11,7 @@
 <a href="https://github.com/kishorekumarKK2009/Kishorekumar-G."><img src="profile/cards/project-2.svg" width="49%" alt="Kishorekumar-G.: Personal portfolio website with responsive projects and developer profile."></a>
 <a href="https://github.com/kishorekumarKK2009/GitHub-Account-Profile"><img src="profile/cards/project-3.svg" width="49%" alt="GitHub-Account-Profile: Automated GitHub profile cards and README with live repository stats."></a>
 </p>
-## Current focus
 
-- **Profile cards:** Maintaining this automated, data-driven GitHub profile project.
 - **Portfolio:** Refining my [personal portfolio](https://kishorekumar-portfolio.onrender.com/).
 
 
