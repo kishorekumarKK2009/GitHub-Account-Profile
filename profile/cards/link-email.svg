@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100"><style>@font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAOkAA8AAAAAB1wAAANNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwATBEICoNMgnsLFAABNgIkAyQEIAWEJgcgG/IFyJ4Fdht1wiZS5CSkPrKaZBCRLp3dk2T9nQNIpO/cBZBlB0vGMhXy1doWPBGK3tDcEiRxP+Z/H0uWtCQLiSETEwTL+y7yCDKOuoFMByrL/zIA//+vpnNphmAeDvjgGA9ue/o5WrbVAoo8WnWnokCzLLBOoAnmnN/Odw6SkjIY3mCQXvr9bvEgCJAKACiKYBB8AgQBLAUVJC1bx3IgxQP4DwABLDU1x9+8n8wwXIAMkJ7dowQL/yFArJKJU7ozkALi4QGEtwQogmDwtL/G+KCR9gXoMLfLYGzRFFBI0JTC32vfAGyjlXn++fcAzB+pWBRk6+vHoKX1GSjKRxBCFMhJgZJ0zpgR8oBxpz3jZUHwyEsBJNAYtC+g74BBUMkKgACggAFyMgiQk0ddYAlRlFbaxuYfgJsV/Y9tt6FSAmxDkP/IAphDdqRg6WAakBfkPIR6MjRdn1rI2SxlUp2fiVSkqdd7JMseOxeLb9noRl77GHdJPkSt2E11497JxyI2ill604kzVjKpI1P06JGgxVua7hzO166tFQ66ZKX1+ZrGVpllB2y0T7TwlBOiDFl2ySXTWRr3fXZmUoOMvBPzPmowiX+i17ByLD0tds9VygaM2mznnbTTvGqzj70Ct23x51W4VmxQrea1KoTWlH5eskyM2P5a7J1W5NSB6exrd61QKVXr7LFplcqqNKr3NBw1aC+q1mpjuYqnawNkvwo1/NFmj8lbCizOk/tecEv/LQUXVZ4knVS4pc8UK/YtnV5GS+MBAWF27MwJ6Ai0ssnurxFAa3u/zlTN28zS8GtozFvA83t7Nri1z+58+tnw3wMvzfzhXasBBJ4t4R3bCH8nLkDoqYT2pVJQgkceg/yTHOAZAiTkHJN9CPjLDAo4IgziJYCYNyChoOukhMRkqG01eZQ2lHzyay0GlFRcIpBKbgoIiSkLqdjfKCsW6I6aa1sIQ20zY11FfWNDIyiiDwUx2sYWWHHUAmXUHDXTU9DHYI1RC0R1lVVXTTUyJpkn9unSNdBekP9DU6e/PxhCLW0xVjJEdVUHK6rngv4MP2RdMTkz0ddlO5vhoBFqlxFl8Y0QWmL5VFHFGGNohNNhMgI1Z9Z5zRaTWoau7v9sQAA=) format('woff2')}
+text{font-family:JBM,monospace}
+.p,.s,.u,.t{animation:pop 14s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+.s{animation-name:show}
+.u{animation-name:up}
+.t{animation-name:type}
+.l{stroke-dasharray:1;animation:line 14s linear infinite backwards}
+.gl{opacity:0;animation:glow 3.5s ease-in-out infinite}
+.cur{animation:blink 1s step-end infinite}
+@keyframes pop{0%{opacity:0;transform:scale(0)}3%{opacity:1;transform:scale(1.15)}5%,91%{opacity:1;transform:none}95%,100%{opacity:0;transform:scale(0)}}
+@keyframes show{0%{opacity:0}1%,91%{opacity:1}94%,100%{opacity:0}}
+@keyframes up{0%{opacity:0;transform:translateY(24px)}4%,91%{opacity:1;transform:none}95%,100%{opacity:0}}
+@keyframes type{0%{opacity:0;transform:translateX(-22px)}4%,91%{opacity:1;transform:none}95%,100%{opacity:0}}
+@keyframes line{0%{stroke-dashoffset:1;opacity:1}18%,91%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes glow{0%,40%,100%{opacity:0}20%{opacity:.7}}
+@keyframes blink{50%{opacity:0}}
+.k{animation:wave3 3s ease-in-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes wave3{0%,100%{opacity:.1;transform:scale(.6)}30%,72%{opacity:1;transform:none}}
+.mosaic{opacity:0;animation:mosaic 14s ease-in-out infinite}
+.photo{animation:photo 14s ease-in-out infinite}
+@keyframes mosaic{0%,28%{opacity:1}40%,86%{opacity:0}93%,100%{opacity:1}}
+@keyframes photo{0%,26%{opacity:0}38%,88%{opacity:1}93%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="320" height="100" fill="#0d1117"/><!--fx--><style>
+.fx{pointer-events:none}
+.fx-dot{opacity:0;animation:fx-rise linear infinite}
+@keyframes fx-rise{0%{opacity:0;transform:translateY(0)}20%,70%{opacity:.55}100%{opacity:0;transform:translateY(-70px)}}
+.fx-run{fill:none;stroke:#ff4a50;stroke-linecap:round;stroke-dasharray:.12 .88;animation:fx-run 6s linear infinite}
+@keyframes fx-run{to{stroke-dashoffset:-1}}
+.fx-shine{animation:fx-shine 5s ease-in-out infinite}
+@keyframes fx-shine{0%,55%{transform:translateX(0)}90%,100%{transform:translateX(var(--d))}}
+.fx-scan{animation:fx-scan 4.5s linear infinite}
+@keyframes fx-scan{to{transform:translateY(var(--d))}}
+.fx-ring{fill:none;stroke:#ff4a50;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:fx-ring 2.4s ease-out infinite}
+@keyframes fx-ring{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.8)}}
+.fx-travel{animation:fx-travel 2.8s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes fx-travel{0%{transform:translateY(0);opacity:0}10%,90%{opacity:1}100%{transform:translateY(var(--d));opacity:0}}
+.fx-slice{opacity:0;animation:fx-glitch 7s steps(1) infinite}
+@keyframes fx-glitch{0%,100%{opacity:0}61%{opacity:.5;transform:translateX(-18px)}63%{opacity:.35;transform:translateX(14px)}65%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.fx{display:none}}
+</style><g class="fx"><rect class="fx-dot" x="231" y="41" width="6" height="6" rx="1" fill="#8f1218" style="animation-duration:6.2s;animation-delay:-6.6s"/><rect class="fx-dot" x="225" y="104" width="4" height="4" rx="1" fill="#ff4a50" style="animation-duration:3.9s;animation-delay:-1.1s"/><rect class="fx-dot" x="162" y="102" width="3" height="3" rx="1" fill="#d11a21" style="animation-duration:5.3s;animation-delay:-0.4s"/><rect class="fx-dot" x="282" y="100" width="6" height="6" rx="1" fill="#d11a21" style="animation-duration:3.5s;animation-delay:-1.4s"/><rect class="fx-dot" x="176" y="69" width="3" height="3" rx="1" fill="#d11a21" style="animation-duration:5.6s;animation-delay:-4.0s"/><rect class="fx-dot" x="183" y="132" width="4" height="4" rx="1" fill="#8f1218" style="animation-duration:4.2s;animation-delay:-2.0s"/><rect class="fx-dot" x="43" y="75" width="3" height="3" rx="1" fill="#ff4a50" style="animation-duration:4.4s;animation-delay:-6.6s"/><rect class="fx-dot" x="294" y="61" width="3" height="3" rx="1" fill="#8f1218" style="animation-duration:3.5s;animation-delay:-0.1s"/></g><!--/fx--><g class="p" style="animation-delay:0.20s"><g transform="translate(112 24) scale(1.0833333333333333)" fill="none" stroke="#e5232a" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></g></g><g class="t" style="animation-delay:0.40s"><text x="148" y="45" font-size="20" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Email</text></g><g class="p" style="animation-delay:0.70s"><rect x="148" y="60" width="8" height="8" rx="1.4" fill="#4c0c11" /></g><g class="p" style="animation-delay:0.80s"><rect x="160" y="60" width="8" height="8" rx="1.4" fill="#8f1218" /></g><g class="p" style="animation-delay:0.90s"><rect x="172" y="60" width="8" height="8" rx="1.4" fill="#d11a21" /></g><g class="p" style="animation-delay:1.00s"><rect x="184" y="60" width="8" height="8" rx="1.4" fill="#ff4a50" /></g><g class="p" style="animation-delay:1.10s"><rect x="196" y="60" width="8" height="8" rx="1.4" fill="#4c0c11" /></g><!--fx--><g class="fx"><circle class="fx-ring" cx="125" cy="37" r="20"/><defs><linearGradient id="fxs"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g class="fx-shine" style="--d:640px"><rect x="-200" y="0" width="120" height="100" fill="url(#fxs)" transform="skewX(-18)"/></g><rect x="2" y="2" width="316" height="96" rx="10" pathLength="1" class="fx-run" stroke-width="7" opacity=".18"/><rect x="2" y="2" width="316" height="96" rx="10" pathLength="1" class="fx-run" stroke-width="2"/></g><!--/fx--></svg>
