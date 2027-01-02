@@ -16,11 +16,6 @@
 - **Profile cards:** Maintaining this automated, data-driven GitHub profile project.
 - **Portfolio:** Refining my [personal portfolio](https://kishorekumar-portfolio.onrender.com/).
 
-## How I work
-
-1. Keep profile details and featured projects in `profile/config.json`.
-2. Refresh GitHub metrics with `npm run fetch`, then generate the cards and README with `npm run render`.
-3. Check the result with `npm run preview`; GitHub Actions refreshes the profile daily and when profile files change.
 
 <p align="center">
 <a href="https://instagram.com/iam_kishore_jerry"><img src="profile/cards/link-instagram.svg" width="24%" alt="Instagram"></a>
